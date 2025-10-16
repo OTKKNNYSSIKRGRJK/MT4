@@ -42,6 +42,10 @@ namespace MT3 {
 		friend Vec3 operator*(const Vec3& v_, float s_);
 		friend Vec3 operator/(const Vec3& v_, float s_);
 
+		inline Vec3 operator-() {
+			return Vec3{ _mm_sub_ps(_mm_setzero_ps(), XMM_) };
+		}
+
 		inline Vec3& operator+=(const Vec3& rhs_) {
 			XMM_ = _mm_add_ps(XMM_, rhs_.XMM_);
 			return *this;
