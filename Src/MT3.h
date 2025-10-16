@@ -59,10 +59,10 @@ namespace MT3 {
 			return *this;
 		}
 
-		inline float Length() const {
+		inline float Norm() const {
 			return _mm_cvtss_f32(_mm_sqrt_ss(_mm_dp_ps(XMM_, XMM_, 0x71)));
 		}
-		inline Vec3 Norm() const {
+		inline Vec3 Unit() const {
 			return Vec3{ _mm_div_ps(XMM_, _mm_sqrt_ps(_mm_dp_ps(XMM_, XMM_, 0x77))) };
 		}
 
