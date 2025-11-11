@@ -19,7 +19,13 @@ namespace MT3 {
 			Vec3 screenP0 = p0 * vpVp_;
 			Vec3 screenP1 = p1 * vpVp_;
 
-			Novice::DrawQuad(
+			Novice::DrawLine(
+				static_cast<int>(screenP0.x), static_cast<int>(screenP0.y),
+				static_cast<int>(screenP1.x), static_cast<int>(screenP1.y),
+				RGBA
+			);
+
+			/*Novice::DrawQuad(
 				static_cast<int>(screenP0.x) - 1, static_cast<int>(screenP0.y),
 				static_cast<int>(screenP1.x) - 1, static_cast<int>(screenP1.y),
 				static_cast<int>(screenP0.x) + 1, static_cast<int>(screenP0.y),
@@ -32,7 +38,7 @@ namespace MT3 {
 				static_cast<int>(screenP0.x), static_cast<int>(screenP0.y) + 1,
 				static_cast<int>(screenP1.x), static_cast<int>(screenP1.y) + 1,
 				0, 0, 1, 1, 0, RGBA
-			);
+			);*/
 		}
 	};
 }
